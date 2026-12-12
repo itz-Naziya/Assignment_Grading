@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignments | Smart Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>Smart Student Portal</h1>
+        <div class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="assignments.html" class="active">Assignments</a>
+            <a href="reports.html">Reports</a>
+            <a href="backups.html">Backups</a>
+        </div>
+    </nav>
+
+    <main>
+        <header>
+            <h2>Assignment Queue</h2>
+            <p>Create and monitor current student submissions.</p>
+        </header>
+
+        <section>
+            <div class="actions">
+                <button onclick="createAssignment()" class="btn btn-primary" style="margin-right: 0.5rem;">New
+                    Assignment</button>
+                <button onclick="refreshAssignmentsTable()" class="btn btn-outline">Refresh</button>
+            </div>
+
+            <div id="table-container">
+                <p>Loading assignments...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', refreshAssignmentsTable);
+    </script>
+</body>
+
+</html>

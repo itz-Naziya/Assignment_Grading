@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reports | Smart Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <h1>Smart Student Portal</h1>
+        <div class="nav-links">
+            <a href="index.html">Dashboard</a>
+            <a href="assignments.html">Assignments</a>
+            <a href="reports.html" class="active">Reports</a>
+            <a href="backups.html">Backups</a>
+        </div>
+    </nav>
+
+    <main>
+        <header>
+            <h2>Performance Reports</h2>
+        </header>
+
+        <section>
+            <div class="actions">
+                <button onclick="refreshReportsTable()" class="btn btn-outline">Refresh</button>
+            </div>
+
+            <div id="table-container">
+                <p>Loading reports...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', refreshReportsTable);
+    </script>
+</body>
+
+</html>
